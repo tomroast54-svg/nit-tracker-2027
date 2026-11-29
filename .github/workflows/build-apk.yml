@@ -1,5 +1,4 @@
 
-
 name: Build NIT Tracker APK
 
 on:
@@ -35,7 +34,7 @@ jobs:
         with:
           gradle-version: '8.7'
 
-            - name: Fix JVM targets
+      - name: Fix JVM targets
         working-directory: project
         run: |
           python3 - <<'PY'
